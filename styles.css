@@ -1,0 +1,263 @@
+/* Body */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(45deg, #21471e, #d57209); /* Gradiente futurista azul */
+    color: #f9f4f4;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.6); /* Fundo escuro com leve transparência */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+header h1 {
+    font-size: 3em;
+    letter-spacing: 5px;
+    color: #ff0019; /* Cor futurista azul */
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+header img {
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(255, 0, 13, 0.7);
+    margin-top: 20px;
+}
+
+header p {
+    font-size: 1.2em;
+    font-weight: 300;
+}
+
+/* Navegação */
+nav {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+nav a {
+    color: #ff0011;
+    text-decoration: none;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0 15px;
+    font-weight: 500;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #fffffe;
+    background-color: #ff0019;
+    border-radius: 25px;
+    transform: translateY(-5px);
+}
+
+/* Conteúdo */
+.container {
+    padding: 40px;
+    flex-grow: 1;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Seção Produtos */
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.product {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(255, 179, 0, 0.7);
+}
+
+.product h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.product p {
+    font-size: 1.1em;
+}
+
+/* Botão de Comprar */
+.product .btn-comprar {
+    display: inline-block;
+    background-color: #ff0000;
+    color: #fcfdff;
+    padding: 12px 25px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.product .btn-comprar:hover {
+    background-color: #bf00ff;
+    transform: translateY(-5px);
+}
+
+.product .btn-comprar:active {
+    background-color: #4a22ff;
+    transform: translateY(0);
+}
+
+/* Seção de Encomenda */
+.encomenda {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(255, 179, 0, 0.4);
+}
+
+.encomenda h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: #ff0019; /* Cor futurista */
+}
+
+.encomenda p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+/* Estilo do formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form label {
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #f8f9f4;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    font-size: 1.1em;
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid #ff0019;
+    border-radius: 10px;
+    color: #f8f9f4;
+    transition: background 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+    background: rgba(255, 0, 25, 0.5); /* Cor de fundo quando focado */
+    outline: none;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+form button {
+    padding: 15px;
+    font-size: 1.2em;
+    color: #fff;
+    background-color: #ff0019;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+form button:hover {
+    background-color: #d57209;
+    transform: translateY(-5px);
+}
+
+/* Rodapé */
+footer {
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Estilo dos Produtos */
+#eu {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgb(255, 0, 21);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: #0bc6c3; /* Cor do texto */
+}
+/* Estilo dos Botões - Voltar à Página Inicial / Fazer Nova Compra */
+#finalizar button {
+    display: inline-block;
+    background-color: #ff0019;  /* Cor de fundo inicial */
+    color: #f8f9f4;  /* Cor do texto */
+    padding: 15px 30px;
+    font-size: 1.5em;
+    font-weight: bold;
+    border-radius: 15px;
+    border: none;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;  /* Adicionando cursor de ponteiro */
+    margin: 10px;
+}
+
+/* Efeito de Hover - Quando o usuário passa o mouse sobre o botão */
+#finalizar button:hover {
+    background-color: #d57209;  /* Cor de fundo quando hover */
+    transform: translateY(-5px);  /* Levanta o botão ao passar o mouse */
+}
+
+/* Efeito de Clique - Quando o usuário clica no botão */
+#finalizar button:active {
+    background-color: #4a22ff;  /* Cor de fundo quando pressionado */
+    transform: translateY(0);  /* Retorna o botão para a posição original */
+}
+
